@@ -2045,7 +2045,7 @@ npm run build
 > tối ưu hóa tối đa chi phí vận hành cũng như nguồn nhân lực cho các đơn vị tổ chức. 
 > 1.2.2. Mục tiêu cụ thể 
 > Để đạt được mục tiêu tổng quát nêu trên, nhóm nghiên cứu phân rã thành các mục 
-> tiêu cụ thể cần hoàn thiện trong suốt quá trình triển khai đề tài bao gồm: 
+> tiêu cụ thể cần hoàn thiện trong suốt quá trình triển khai đề tài bao gồm : 
 > Về mặt phân tích và thiết kế hệ thống: 
 > ○ Khảo sát chi tiết quy trình nghiệp vụ tổ chức sự kiện thực tế để xác 
 > định đúng hành vi và nhu cầu của 5 tác nhân (Actor) tham gia vào hệ 
@@ -2086,7 +2086,7 @@ npm run build
 ### Trang 23:
 
 > Về mặt ứng dụng giải pháp công nghệ mới: 
-> ○ Làm chủ công nghệ WebSocket (Socket.IO) để xử lý truyền tải thông 
+> ○ Làm chủ công nghệ WebSocket(Socket.IO) để xử lý truyền tải thông 
 > điệp hai chiều, đồng bộ tức thời trạng thái sơ đồ ghế ngồi đến tất cả 
 > các client đang kết nối nhằm loại bỏ hoàn toàn hiện tượng tranh chấp 
 > đặt trùng chỗ (Race Condition). 
@@ -2317,8 +2317,8 @@ npm run build
 > (Client gửi yêu cầu và Server phản hồi rồi ngắt kết nối). Cơ chế này gây lãng phí tài 
 > nguyên và tạo độ trễ lớn khi cần cập nhật dữ liệu liên tục. 
 > Giải pháp thay thế là giao thức WebSocket – một giao thức truyền thông cho phép 
-> thiết lập kênh liên lạc song công (Full-duplex) toàn phần trên một kết nối TCP duy 
-> nhất. Sau khi thực hiện cái bắt tay ban đầu (Handshake), kênh kết nối được duy trì 
+> thiết lập kênh liên lạc song công(Full-duplex) toàn phần trên một kết nối TCP duy 
+> nhất. Sau khi thực hiện cái bắt tay ban đầu(Handshake), kênh kết nối được duy trì 
 > liên tục, cho phép cả Client và Server có thể chủ động đẩy dữ liệu về phía nhau bất 
 > kỳ lúc nào với chi phí tiêu hao băng thông tối thiểu. 
 > 2.2.2. Giải pháp đồng bộ trạng thái sơ đồ ghế ngồi với Socket.IO 
@@ -2329,8 +2329,8 @@ npm run build
 > Trong hệ thống Lumina EMS, Socket.IO được ứng dụng để xử lý bài toán giữ ghế 
 > tương tác (Hold Seat). Khi một khách hàng click chọn một vị trí trên SeatMap, một 
 > sự kiện (event) mang theo mã ghế và trạng thái lập tức được phát tán (broadcast) 
-> đến tất cả các máy trạm khác đang truy cập vào cùng một phòng (Room) sự kiện. 
-> Logic này đảm bảo tính bất biến trạng thái dữ liệu (Data Invariance), cô lập tài 
+> đến tất cả các máy trạm khác đang truy cập vào cùng một phòng(Room) sự kiện. 
+> Logic này đảm bảo tính bất biến trạng thái dữ liệu(Data Invariance), cô lập tài 
 > nguyên đang giao dịch và loại bỏ hoàn toàn rủi ro tranh chấp đặt trùng chỗ 
 > (Double-booking) giữa các khách hàng. 
 > 2.3. Hạ tầng dữ liệu phi quan hệ (NoSQL Document-Oriented) 
@@ -2367,7 +2367,7 @@ npm run build
 > hình chi tiết hàng mục dịch vụ hoặc danh sách thiết bị trực tiếp vào 
 > Document SuKien). Giải pháp này giúp lấy toàn bộ dữ liệu cần thiết chỉ qua 
 > một truy vấn duy nhất (Single Read Operation). 
-> ● DBRefs / Object Reference (Tham chiếu đối tượng): Đối với các thực thể có 
+> ● DBRefs / Object Reference(Tham chiếu đối tượng): Đối với các thực thể có 
 > kích thước biến động lớn và độc lập như VeDienTu hay HopDong, hệ thống 
 > sử dụng kiểu dữ liệu ObjectId của Mongoose để tham chiếu liên kết đến 
 > maNguoiDung hay maSuKien, đảm bảo cân bằng giữa hiệu năng truy xuất 
