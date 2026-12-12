@@ -164,7 +164,7 @@ graph TB
     subgraph "Database & Monitoring"
         MONGO["🍃 MongoDB / Mongoose 9<br/>45 Collections"]
         PROM["📊 Prometheus<br/>Metrics"]
-    end
+    end 
 
     subgraph "External Services"
         GEMINI["🤖 Google Gemini API"]
